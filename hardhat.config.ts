@@ -152,6 +152,10 @@ const userConfig: HardhatUserConfig = {
             zksync: true,
             verifyURL: "https://explorer.sepolia.era.zksync.dev/contract_verification",
         },
+        hppSepolia: {
+            ...sharedNetworkConfig,
+            url: "https://sepolia.hpp.io",
+        },
     },
     deterministicDeployment,
     namedAccounts: {
