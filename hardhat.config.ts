@@ -135,6 +135,10 @@ const userConfig: HardhatUserConfig = {
             ...sharedNetworkConfig,
             url: "https://sepolia.era.zksync.dev",
         },
+        hppSepolia: {
+            ...sharedNetworkConfig,
+            url: "https://sepolia.hpp.io",
+        },
     },
     deterministicDeployment,
     namedAccounts: {
