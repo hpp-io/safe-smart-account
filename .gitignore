@@ -9,6 +9,8 @@ deployments/
 env/
 dist/
 .env
+.env.hpp-sepolia
+.env.hpp-mainnet
 bin/
 solc
 coverage/
